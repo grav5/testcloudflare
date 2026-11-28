@@ -12,7 +12,7 @@ There is no build, lint, or test tooling. To preview locally, serve `public/` wi
 
 ## Deployment
 
-Deployed as a Cloudflare **Workers** project (static assets only) via Workers Builds connected to GitHub. [wrangler.jsonc](wrangler.jsonc) sets the project name (`testcloudflare`, must match the Cloudflare project) and points assets at `./public`. Only files in `public/` are published; repo files like this one are not. Production deploys from `main`; pushes to other branches (e.g. `dev`) produce preview versions.
+Deployed as a Cloudflare **Workers** project (static assets only) via Workers Builds connected to GitHub. [wrangler.jsonc](wrangler.jsonc) sets the project name (`testcloudflare`, must match the Cloudflare project) and points assets at `./public`. Only files in `public/` are published; repo files like this one are not. Production deploys from `main`; pushes to other branches (e.g. `dev`) run `npx wrangler preview`, which fails unless `wrangler.jsonc` keeps its (empty) `"previews": {}` block. The `dev` preview is served at `https://dev-testcloudflare.frederic-c-gravel.workers.dev`.
 
 ## Conventions
 
