@@ -29,10 +29,68 @@ body {
   line-height: 1.65;
 }
 
+body > header {
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+nav ul {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover { border-color: var(--accent); }
+
+nav a[aria-current="page"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 main {
   max-width: 720px;
   margin: 0 auto;
 }
+
+article > header > p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+article > header > p:first-child {
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+h3 { margin: 0 0 4px; font-size: 1rem; }
+
+ol { margin: 0; padding-left: 1.25rem; }
+
+ol > li { margin-bottom: 16px; }
+
+dl { margin: 0; }
+
+dt { font-weight: 700; margin-top: 12px; }
+
+dd { margin: 0 0 4px; color: var(--muted); }
+
+q { font-style: italic; }
 
 article {
   background: var(--card);
